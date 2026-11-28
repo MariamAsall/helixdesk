@@ -83,6 +83,3 @@ pnpm dev
 - `docs/adr/`: architecture decision records
 - `docs/devlog.md`: what I built and learned each day
 
-## License
-
-MIT
